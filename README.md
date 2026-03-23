@@ -1,8 +1,7 @@
-# 🚀 Task Flow - Premium To-Do App
+# 🚀 Task Flow - To-Do App
 
 **Task Flow** is a high-performance, aesthetically pleasing to-do list application built with **React**, **Vite**, and **Tailwind CSS 4**. It features a modern glassmorphic UI, smooth transitions, and persistent data storage.
 
-![App Preview](https://via.placeholder.com/800x400/0f172a/ffffff?text=Task+Flow+Preview)
 
 ## ✨ Features
 
